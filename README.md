@@ -116,5 +116,5 @@ Potential features planned for future versions:
 
 ## Acknowledgment
 
-This project was developed as a learning exercise in Rust systems programming.  
+This project was developed as a learning exercise in Python systems programming.  
 AI assistance (ChatGPT) was used to explore architectural improvements, optimization strategies, and design refinements. All implementation decisions and final structure were reviewed and integrated manually.
